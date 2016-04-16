@@ -38,5 +38,4 @@
 ![](https://github.com/ozcaan11/AspNet-EF-PizzaProject/blob/master/Pizza_Bootstarp/screenshots/site/008%20-%20men%C3%BC%20detay.PNG)
 ***
 
-***
 ##### [@ozcaan11](https://twitter.com/ozcaan11)
