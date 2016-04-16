@@ -1,1 +1,1 @@
- 
+ [@ozcaan11](https://twitter.com/ozcaan11) tarafından yapılmıştır . Detaylı bilgi için ozcanyd@gmail.com[@ozcaan11]
